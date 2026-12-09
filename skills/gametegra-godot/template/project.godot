@@ -1,0 +1,26 @@
+; Engine configuration file.
+; [display] yalnız editörde ve masaüstü çalıştırıcısında geçerlidir: player oyunu telefonun yüzeyinde
+; piksel olarak, ölçeksiz gösterir (paketin ekran ayarları uygulanmaz). Arayüzü game/Main.lua ölçekler.
+
+config_version=5
+
+[application]
+
+config/name="__NAME__"
+run/main_scene="res://dev/dev_runner.tscn"
+config/features=PackedStringArray("4.6", "Mobile")
+
+[display]
+
+window/size/viewport_width=720
+window/size/viewport_height=1280
+window/handheld/orientation=6
+
+[rendering]
+
+renderer/rendering_method="mobile"
+textures/vram_compression/import_etc2_astc=true
+
+[editor]
+
+export/convert_text_resources_to_binary=false
